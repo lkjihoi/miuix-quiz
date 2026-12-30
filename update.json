@@ -1,13 +1,14 @@
 {
-  "versionCode": 266,
-  "versionName": "2.5.4",
-  "apkUrl": "https://github.com/lkjihoi/miuix-quiz/releases/download/v2.5.4/miuix-quiz-2.5.4-release.apk",
-  "sha256": "366f1436d367ff368253289335e405ffcb306b61607ac373114dc5dfd945e681",
-  "size": 2126381,
+  "versionCode": 267,
+  "versionName": "2.5.5",
+  "apkUrl": "https://github.com/lkjihoi/miuix-quiz/releases/download/v2.5.5/miuix-quiz-2.5.5-release.apk",
+  "sha256": "8bf7062ed3249ddfc4345e2d88be8c0ac7f99bc41d8db680c3a438bc77b20126",
+  "size": 2126377,
   "minSdk": 26,
   "force": false,
   "publishedAt": "2026-12-30",
   "notes": [
-    "设置页新增「教程 → 使用教程」入口：从导入题库、刷题、整理与复习到外观和更新，一页讲清楚"
+    "优化启动流程与后台任务，提升稳定性",
+    "修复若干细节问题，改善使用体验"
   ]
 }
