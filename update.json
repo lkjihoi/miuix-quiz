@@ -1,15 +1,15 @@
 {
-  "versionCode": 264,
-  "versionName": "2.5.2",
-  "apkUrl": "https://github.com/lkjihoi/miuix-quiz/releases/download/v2.5.2/miuix-quiz-2.5.2-release.apk",
-  "sha256": "8a166fee46ed8f1a61e30d821aebd924617102ebbe662772444979dee7fc032a",
+  "versionCode": 265,
+  "versionName": "2.5.3",
+  "apkUrl": "https://github.com/lkjihoi/miuix-quiz/releases/download/v2.5.3/miuix-quiz-2.5.3-release.apk",
+  "sha256": "40f085d4564cd81e80f1ce74b8302a3470bd7e45c05d92ee896b0e004b2dc31c",
   "size": 2126381,
   "minSdk": 26,
   "force": false,
   "publishedAt": "2026-12-30",
   "notes": [
-    "启动时自动检查更新（每 24 小时一次），发现新版本自动弹出更新弹窗",
-    "更新到新版本后首次启动自动弹出本次更新内容（可在更新日志中再次查看）",
-    "更新下载节点新增 gh-proxy.com，继续按多节点顺序自动回退并校验 SHA-256"
+    "优化更新清单节点顺序：优先使用响应更快的节点，gh-proxy.com 作为常用候选，减少个别节点卡住时的等待",
+    "检查更新和下载在切换页面/标签后继续运行，不会中断",
+    "更新弹窗点击空白处不会自动关闭，只能通过按钮操作"
   ]
 }
