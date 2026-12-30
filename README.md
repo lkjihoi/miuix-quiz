@@ -3,7 +3,7 @@
 一个大学生自用的刷题 App：界面走 Xiaomi HyperOS / Miuix 风格，好看也好用。  
 自己的题库（JSON）导入进来就能刷，支持单选、多选、判断、填空，还能记错题、看解析、整理试卷夹、保存成绩。
 
-> **最新版本：v2.5.3**  
+> **最新版本：v2.5.4**  
 > 👉 [下载最新版 APK](https://github.com/lkjihoi/miuix-quiz/releases/latest) ｜ [查看全部版本（含历史版本）](https://github.com/lkjihoi/miuix-quiz/releases)
 
 ---
