@@ -1,7 +1,7 @@
 {
   "versionCode": 261,
   "versionName": "2.4.28",
-  "apkUrl": "https://raw.githubusercontent.com/lkjihoi/miuix-quiz/main/miuix-quiz-2.4.28-release.apk",
+  "apkUrl": "https://github.com/lkjihoi/miuix-quiz/releases/download/v2.4.28/miuix-quiz-2.4.28-release.apk",
   "sha256": "cc35c8b329a6ffdd96525323def4d1cb753d8938c8bc9fda3dc6257ed3bf4416",
   "size": 2109877,
   "minSdk": 26,
@@ -12,5 +12,6 @@
     "HyperOS 视觉优化：纯色 squircle 卡片、彩色图标底托、深色模式玻璃下拉弹层",
     "题库页精简重构：顶部快捷胶囊、横向试卷夹、批量管理上移",
     "修复搜索清空/删除后结果不刷新；横向胶囊两端弹性回弹"
-  ]
+  ],
+  "releaseUrl": "https://github.com/lkjihoi/miuix-quiz/releases/tag/v2.4.28"
 }
