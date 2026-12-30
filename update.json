@@ -1,17 +1,14 @@
 {
-  "versionCode": 261,
-  "versionName": "2.4.28",
-  "apkUrl": "https://github.com/lkjihoi/miuix-quiz/releases/download/v2.4.28/miuix-quiz-2.4.28-release.apk",
-  "sha256": "cc35c8b329a6ffdd96525323def4d1cb753d8938c8bc9fda3dc6257ed3bf4416",
-  "size": 2109877,
+  "versionCode": 262,
+  "versionName": "2.5.0",
+  "apkUrl": "https://github.com/lkjihoi/miuix-quiz/releases/download/v2.5.0/miuix-quiz-2.5.0-release.apk",
+  "sha256": "2a5365419eb6c2e4b1248a6bf0e0cbe2e88cd0383c80b13ce79c77d11e8cd11e",
+  "size": 2109997,
   "minSdk": 26,
   "force": false,
   "publishedAt": "2026-12-30",
   "notes": [
-    "Miuix 0.9.5-rc07",
-    "HyperOS 视觉优化：纯色 squircle 卡片、彩色图标底托、深色模式玻璃下拉弹层",
-    "题库页精简重构：顶部快捷胶囊、横向试卷夹、批量管理上移",
-    "修复搜索清空/删除后结果不刷新；横向胶囊两端弹性回弹"
-  ],
-  "releaseUrl": "https://github.com/lkjihoi/miuix-quiz/releases/tag/v2.4.28"
+    "设置 → 关于新增「检查更新」：从最新 Release 读取更新清单，发现新版本可查看更新日志",
+    "支持应用内下载安装包并校验 SHA-256，校验通过后一键拉起系统安装页完成更新"
+  ]
 }
